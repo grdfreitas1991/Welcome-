@@ -124,6 +124,8 @@ As imagens deste repositório são ilustrações conceituais, com dados fictíci
 
 Plataforma de gestão de riscos, normas e controles, com apoio de IA na análise.
 
+**Mais que um protótipo:** é um ecossistema que construí do zero, do desenvolvimento à configuração e à hospedagem, com avaliações automatizadas e integrações para fornecer e receber informações.
+
 **Valor para o negócio**
 - Uma visão única dos riscos e dos controles, no lugar de planilhas espalhadas.
 - Menos tempo para preparar comitês, auditorias e respostas a reguladores.
@@ -135,7 +137,7 @@ Plataforma de gestão de riscos, normas e controles, com apoio de IA na análise
 
 ![Hub de Riscos](docs/telas/hub-de-riscos.svg)
 
-**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
+**Ecossistema completo, construído do zero.** [Agende uma demonstração pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
