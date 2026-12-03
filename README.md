@@ -77,6 +77,8 @@ O que eu levo dessa experiência: um teste de intrusão só gera valor quando al
 
 **Reguladores e referências:** Banco Central (segurança cibernética), OWASP, MITRE ATT&CK, CIS Controls, NIST e ISO 27001.
 
+**Conscientização com testes de phishing.** Uso simulações de phishing na conscientização em segurança, para medir e melhorar a reação das pessoas a uma isca. É uma forma de cumprir a avaliação periódica de pessoal pedida pela Resolução CMN nº 4.893/2021, art. 3º, VI, "a".
+
 ### Sistema de gestão de continuidade de negócios
 
 Criei o sistema de gestão de continuidade de negócios: o conjunto de método, instrumentos e rotina que mantém o plano de continuidade vivo, testado e com evidência.
