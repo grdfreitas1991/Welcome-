@@ -6,6 +6,25 @@
 <title>Gustavo Roberto de Freitas · GRC com IA</title>
 <meta name="description" content="Gustavo Roberto de Freitas: riscos, controles internos, privacidade e IA aplicada. Soluções de GRC com IA e automação.">
 <meta name="theme-color" content="#0E6B73">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E6B73'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23fff'%3EGF%3C/text%3E%3Ccircle cx='52' cy='12' r='5' fill='%23F5C518'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="https://grdfreitas1991.github.io/Welcome-/og/icone.png">
+<link rel="canonical" href="https://grdfreitas1991.github.io/Welcome-/">
+<link rel="alternate" hreflang="pt-BR" href="https://grdfreitas1991.github.io/Welcome-/">
+<link rel="alternate" hreflang="en" href="https://grdfreitas1991.github.io/Welcome-/en/">
+<link rel="alternate" hreflang="es" href="https://grdfreitas1991.github.io/Welcome-/es/">
+<link rel="alternate" hreflang="x-default" href="https://grdfreitas1991.github.io/Welcome-/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gustavo Roberto de Freitas">
+<meta property="og:title" content="Gustavo Roberto de Freitas · GRC com IA">
+<meta property="og:description" content="Riscos, controles e conformidade, com método e com IA. Plano diretor, testes de intrusão, continuidade e 7 soluções desenvolvidas do zero.">
+<meta property="og:url" content="https://grdfreitas1991.github.io/Welcome-/">
+<meta property="og:image" content="https://grdfreitas1991.github.io/Welcome-/og/og-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gustavo Roberto de Freitas · GRC com IA">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{if(localStorage.getItem("gf-daltonico")==="1")document.documentElement.dataset.cb="1"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
@@ -392,6 +411,31 @@ section.bloco{padding:64px 0 8px}
 .cta-fixo span{font-weight:700;font-size:15px;line-height:1.2}
 .cta-fixo small{font-size:12px;opacity:.82;line-height:1.2}
 @media (max-width:560px){.cta-fixo{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));justify-content:center}body{padding-bottom:84px}}
+
+/* idiomas e acessibilidade: discretos, no topo */
+.ferr{display:flex;align-items:center;gap:6px}
+.idiomas{display:flex;background:var(--folha-2);border:1px solid var(--linha);border-radius:999px;padding:2px}
+.idiomas a{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--apoio);text-decoration:none;padding:4px 8px;border-radius:999px;line-height:1.2}
+.idiomas a:hover{color:var(--tinta)}
+.idiomas a[aria-current]{background:var(--folha);color:var(--marca);box-shadow:0 1px 2px rgba(15,27,45,.12)}
+.cb{width:30px;height:30px;display:grid;place-items:center;border-radius:999px;border:1px solid var(--linha);background:var(--folha-2);color:var(--apoio);cursor:pointer;padding:0}
+.cb:hover{color:var(--tinta)}
+.cb svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cb[aria-pressed="true"]{background:var(--marca);border-color:var(--marca);color:#fff}
+.topo nav a,.marca b{white-space:nowrap}
+@media (max-width:1180px){.topo nav:not(.idiomas){display:none}.ferr{margin-left:auto}}
+@media (max-width:760px){.topo nav.idiomas{display:flex}.topo .miolo{gap:10px}.ferr{margin-left:auto}.marca>span:not(.mono){display:none}.topo .btn{padding:8px 13px;font-size:14px}}
+/* modo para daltônicos: paleta Okabe-Ito e nenhum estado só por cor */
+:root[data-cb="1"]{--ok:#005A8D;--ok-fundo:#E1EEF7;--atencao:#7A4F00;--atencao-fundo:#FCEBC4;--critico:#A63D00;--critico-fundo:#FBE1D2}
+:root[data-cb="1"] .cel.n1{background:#CFE6F5}
+:root[data-cb="1"] .cel.n2{background:#F3E6A6}
+:root[data-cb="1"] .cel.n3{background:#F5C77E repeating-linear-gradient(45deg,rgba(0,0,0,.10) 0 2px,transparent 2px 7px)}
+:root[data-cb="1"] .cel.n4{background:#EFA27A repeating-linear-gradient(45deg,rgba(0,0,0,.16) 0 2px,transparent 2px 5px),repeating-linear-gradient(-45deg,rgba(0,0,0,.16) 0 2px,transparent 2px 5px)}
+:root[data-cb="1"] .pill.ok::before{content:"✓"}
+:root[data-cb="1"] .pill.at::before{content:"!"}
+:root[data-cb="1"] .pill.cr::before{content:"▲"}
+:root[data-cb="1"] .pronto i{border-radius:2px;transform:rotate(45deg)}
+:root[data-cb="1"] img[src*="telas/"],:root[data-cb="1"] #pd-img{filter:saturate(.55) contrast(1.05)}
 @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -401,6 +445,10 @@ section.bloco{padding:64px 0 8px}
   <div class="miolo">
     <a class="marca" href="#inicio"><span class="mono" aria-hidden="true">GF</span><span><b>Gustavo Roberto de Freitas</b><small>GRC com IA e automação</small></span></a>
     <nav aria-label="Seções"><a href="#plano">Plano diretor</a><a href="#frentes">Frentes</a><a href="#experiencia">Experimente</a><a href="#solucoes">Soluções</a><a href="#destaques">Destaques</a><a href="#contato">Contato</a></nav>
+    <div class="ferr">
+      <nav class="idiomas" aria-label="Idioma"><a href="index.html" lang="pt-BR" aria-current="true" title="Português">PT</a><a href="en/index.html" lang="en" title="English">EN</a><a href="es/index.html" lang="es" title="Español">ES</a></nav>
+      <button type="button" class="cb" id="cb" aria-pressed="false" title="Modo para daltônicos" aria-label="Modo para daltônicos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/><path d="M12 8.8v6.4" class="cb-meia"/></svg></button>
+    </div>
     <a class="btn" href="#contato" data-contato>Falar comigo</a>
   </div>
 </header>
@@ -854,6 +902,9 @@ $$("[data-contato]").forEach(a=>{if(a.closest(".topo"))return;a.onclick=e=>{e.pr
  const upd=()=>cta.classList.toggle("vis",passou&&!noFim);
  new IntersectionObserver(es=>{passou=!es[0].isIntersecting;upd()}).observe(abre);
  new IntersectionObserver(es=>{noFim=es[0].isIntersecting;upd()}).observe(fim);}
+
+{const b=$("#cb"),r=document.documentElement;const p=()=>b.setAttribute("aria-pressed",r.dataset.cb==="1");p();
+ b.onclick=()=>{if(r.dataset.cb==="1")delete r.dataset.cb;else r.dataset.cb="1";try{localStorage.setItem("gf-daltonico",r.dataset.cb==="1"?"1":"0")}catch(e){}p()};}
 </script>
 </body>
 </html>
