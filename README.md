@@ -1,5 +1,7 @@
 ![Gustavo Roberto de Freitas](docs/banner.svg)
 
+<p align="right"><sub>🌐 <b>Português</b> · <a href="https://grdfreitas1991.github.io/Welcome-/en/">English</a> · <a href="https://grdfreitas1991.github.io/Welcome-/es/">Español</a> · <a href="https://grdfreitas1991.github.io/Welcome-/cartao/">Cartão</a></sub></p>
+
 # Riscos, controles e conformidade, com método e com IA
 
 <sub><i>“Os planos bem elaborados levam à fartura.”</i> Provérbios 21:5 (NVI)</sub>
