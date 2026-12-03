@@ -6,7 +6,7 @@
 
 <sub><i>“Os planos bem elaborados levam à fartura.”</i> Provérbios 21:5 (NVI)</sub>
 
-Olá! Sou Gustavo Roberto de Freitas. Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e faço duas coisas bem: **coloco áreas de riscos e controles de pé com um plano diretor** e **construo soluções de IA e automação** para sustentar esse plano.
+Olá! Sou Gustavo Roberto de Freitas. Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e faço duas coisas bem: **coloco áreas de riscos e controles de pé com um plano diretor** e **crio soluções com IA e automação que resolvem problemas reais**, para sustentar esse plano.
 
 Este repositório é uma vitrine. Ele mostra o método que uso e as soluções que desenvolvi de forma independente. **O código não é público.**
 
