@@ -79,11 +79,11 @@ O que eu levo dessa experiência: um teste de intrusão só gera valor quando al
 
 **Reguladores e referências:** Banco Central (segurança cibernética), OWASP, MITRE ATT&CK, CIS Controls, NIST e ISO 27001.
 
-**Conscientização com testes de phishing.** Uso simulações de phishing na conscientização em segurança, para medir e melhorar a reação das pessoas a uma isca. É uma forma de cumprir a avaliação periódica de pessoal pedida pela Resolução CMN nº 4.893/2021, art. 3º, VI, "a".
+**Conscientização e aculturamento, desde 2011.** Já implementei plataformas gamificadas e uso simulações de phishing para medir e melhorar a reação das pessoas a uma isca. A experiência em aculturamento também aparece nas [trilhas de capacitação](#trilhas-de-capacitação), com certificado emitido. É uma forma de cumprir a avaliação periódica de pessoal pedida pela Resolução CMN nº 4.893/2021, art. 3º, VI, "a".
 
 ### Sistema de gestão de continuidade de negócios
 
-Criei o sistema de gestão de continuidade de negócios: o conjunto de método, instrumentos e rotina que mantém o plano de continuidade vivo, testado e com evidência.
+Atuo com contingência desde 2011: comecei como executor e hoje trago a visão de riscos, em ambientes on-premises, em nuvem e híbridos. Criei o sistema de gestão de continuidade de negócios: o conjunto de método, instrumentos e rotina que mantém o plano de continuidade vivo, testado e com evidência.
 
 - **Análise de impacto (BIA):** base relacional que liga processos, sistemas e fornecedores, para mostrar quais áreas dependem do mesmo recurso.
 - **Estratégia e planos:** prioridades e tempos de recuperação definidos a partir do impacto, com um plano de continuidade simples de manter.
@@ -255,6 +255,7 @@ Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do z
 - Privacidade por padrão, em linha com a LGPD.
 - IA com governança: nenhum dado sensível é enviado a modelos sem aprovação.
 - Segregação de funções e trilha de auditoria em todas as soluções.
+- Atualização constante: acompanho as tendências e as mudanças de mercado e de tecnologia, e adapto o método à realidade de cada empresa.
 
 <img src="docs/pilares.svg" alt="Os três pilares. Missão: Provérbios 21:5. Visão: Provérbios 22:3. Valores: Provérbios 22:29 (NVI).">
 
