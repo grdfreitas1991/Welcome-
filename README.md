@@ -131,7 +131,7 @@ Plataforma de gestão de riscos, normas e controles, com apoio de IA na análise
 
 ![Hub de Riscos](docs/telas/hub-de-riscos.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20Riscos).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -150,7 +150,7 @@ Gestão de identidades e acessos, integrada ao Hub de Riscos.
 
 ![IAM Hub](docs/telas/iam-hub.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20IAM%20Hub).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -169,7 +169,7 @@ Apoio às rotinas de prevenção à lavagem de dinheiro e ao financiamento do te
 
 ![Hub de PLD](docs/telas/hub-de-pld.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20PLD).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -188,7 +188,7 @@ Gestão de continuidade de negócios, da análise de impacto ao teste.
 
 ![Solução de GCN](docs/telas/gcn.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Solu%C3%A7%C3%A3o%20de%20GCN).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -207,7 +207,7 @@ Gestão do ciclo de vida de contratos, integrada aos demais hubs.
 
 ![Pacta CLM](docs/telas/pacta-clm.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Pacta%20CLM).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -225,7 +225,7 @@ Projeto de laboratório: agente de apoio a testes de intrusão, usado apenas em 
 
 ![OffSec Copilot](docs/telas/offsec-copilot.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20OffSec%20Copilot).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -241,7 +241,7 @@ Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do z
 
 ![Trilhas de capacitação](docs/telas/trilhas.svg)
 
-**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Trilhas%20de%20capacita%C3%A7%C3%A3o).
+**Protótipo pronto.** [Agende uma apresentação pelo LinkedIn](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a).
 
 ---
 
@@ -257,7 +257,6 @@ Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do z
 Quer montar um plano diretor ou conversar sobre alguma das soluções?
 
 - LinkedIn: [linkedin.com/in/gustavo-roberto-de-freitas-32772916a](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a)
-- E-mail: grdfreit@gmail.com
 - Portfólio interativo: [grdfreitas1991.github.io/Welcome-](https://grdfreitas1991.github.io/Welcome-/)
 
 ## Direitos
