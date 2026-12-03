@@ -258,7 +258,7 @@ Quer montar um plano diretor ou conversar sobre alguma das soluções?
 
 - LinkedIn: [linkedin.com/in/gustavo-roberto-de-freitas-32772916a](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a)
 - E-mail: grdfreit@gmail.com
-- Portfólio interativo: disponível sob pedido
+- Portfólio interativo: [grdfreitas1991.github.io/Welcome](https://grdfreitas1991.github.io/Welcome/)
 
 ## Direitos
 
